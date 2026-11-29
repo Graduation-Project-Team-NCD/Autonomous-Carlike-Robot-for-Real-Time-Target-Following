@@ -142,9 +142,9 @@ Autonomous-Carlike-Robot-for-Real-Time-Target-Following/
    
 ---
 ## Team Members:
-   [karam alhawat](https://github.com/karamalhawat)
-   [Ali Ali](https://github.com/AliB0239)
-   [Saleh Rabea](https://github.com/Saleh-Rabea)
+- [karam alhawat](https://github.com/karamalhawat)
+- [Ali Ali](https://github.com/AliB0239)
+- [Saleh Rabea](https://github.com/Saleh-Rabea)
 
 ---
 ## License:
